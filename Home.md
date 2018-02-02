@@ -12,6 +12,7 @@ The framework offers a unique integration of formal reasoning and evolutionary c
 
 ## Installation
 The source codes of ADAC are available on demand. To get started, download the [ABC synthesis and verification tool](https://people.eecs.berkeley.edu/~alanmi/abc/abc.htm). You need to modify the following source files 
+
 * in `abc/Makefile` add the path to the the ADAC source codes to the MODULES variable, e.g.
     * `../src/` 
     * `../src/newbdd`)
@@ -22,3 +23,9 @@ The source codes of ADAC are available on demand. To get started, download the [
     * add the invocation of the methods to `Abc_FrameInit`:
          * `MiterN_Init( pAbc );`
          * `CGP_Init( pAbc );`
+
+Moreover, you need to install the following libraries and tools (if not already installed):
+* the readline library development package
+* YOSYS synthesis tool
+* the BuDDy BDD library
+

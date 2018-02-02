@@ -26,6 +26,14 @@ The source codes of ADAC are available on demand. To get started, download the [
 
 Moreover, you need to install the following libraries and tools (if not already installed):
 * the readline library development package
+    * `sudo apt-get install libreadline6-dev`
 * YOSYS synthesis tool
+    * `sudo apt-get install yosys`
 * the BuDDy BDD library
+    * go to `ADAC/src/bdd/buddy-2.4/` and run:
+    * `./configure`
+    * `make`
+    * `make install`
+
+
 

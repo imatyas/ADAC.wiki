@@ -1,7 +1,7 @@
 Welcome to A DUCK wiki!
 
 ## Overview
-ADAC is a framework for automated design of approximate circuits and provides two main functionalities:
+ADAC is a framework for automated design of approximate circuits that provides two main functionalities:
 * automated design of approximate circuits based on Cartesian Genetic Programming and SAT/BDD/simulation-based error evaluation,
 * computing the error distance between two given circuits (SAT/simulation-based).
 

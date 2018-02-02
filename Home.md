@@ -23,3 +23,6 @@ The framework offers a unique integration of formal reasoning and evolutionary c
 * [Example Results](https://github.com/imatyas/ADAC/wiki/Example-Results)
 
 
+### Basic ADAC Scheme
+![ADAC schematic](https://github.com/imatyas/ADAC/blob/master/img/duckling.jpg)
+

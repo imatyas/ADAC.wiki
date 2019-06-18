@@ -13,7 +13,7 @@ parameters of a candidate solution,
 
 The framework offers a unique integration of formal reasoning and evolutionary circuit optimisation. To be easily accessible, ADAC is implemented as a new module for the ABC tool, a state-of-the-art system for circuit synthesis and verification.
 
-**A precompiled binary of ADAC can be provided on demand.**
+**A binary (unix) of ADAC can be provided on demand.**
 
 
 ## See Also

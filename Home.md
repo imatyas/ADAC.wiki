@@ -31,7 +31,7 @@ The framework offers a unique integration of formal reasoning and evolutionary c
      
   
 
-## Current ADAC Schematic
+## Current ADAC
 ![ADAC schematic](https://github.com/imatyas/ADAC/blob/master/img/duckling.jpg)
 
 ## Future work will include
